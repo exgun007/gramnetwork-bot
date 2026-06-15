@@ -1,0 +1,19 @@
+# Runtime / user-specific data (jangan di-commit)
+config/accounts/*.json
+!config/accounts/sample.json
+config/state.json
+logs/
+*.log
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Backups
+*.bak
+*.backup
+*.orig

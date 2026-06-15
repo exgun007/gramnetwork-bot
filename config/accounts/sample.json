@@ -1,0 +1,7 @@
+{
+  "name": "primary",
+  "enabled": true,
+  "initData": "user=%7B%22id%22%3A1234567890%2C%22first_name%22%3A%22YourName%22%2C...%22username%22%3A%22yourusername%22...%7D&chat_instance=...&chat_type=...&start_param=...&auth_date=...&signature=...&hash=...",
+  "telegram_user_id": 1234567890,
+  "note": "Template. GANTI `initData` & `telegram_user_id` punya lo sendiri. Rename file ini ke nama akun lo (mis. akun1.json) atau hapus + tambah lewat menu interaktif (opsi 9)."
+}
